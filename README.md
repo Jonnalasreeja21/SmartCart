@@ -107,7 +107,7 @@ SmartCart/
 
 ## Configuration and security
 
-The application reads settings from environment variables; `.env` is loaded for local development and ignored by Git. Never commit real passwords, API secrets, or Flask secret keys. Credentials that were committed previously may remain in Git history: revoke or rotate any real SMTP and Razorpay credentials with their providers. Changing this repository does not invalidate exposed credentials. Use Razorpay test credentials while developing, and deploy behind a production WSGI server rather than Flask's built-in server.
+The application reads settings from environment variables; `.env` is loaded for local development and ignored by Git. Never commit real passwords, API secrets, or Flask secret keys. The committed `.env.example` contains placeholders only. If any real credentials were committed in an earlier version, revoke or rotate them with their providers immediately; changing this repository does not invalidate exposed credentials. See [SECURITY.md](SECURITY.md) for the credential-handling and rotation checklist. Use Razorpay test credentials while developing, and deploy behind a production WSGI server rather than Flask's built-in server.
 
 ## License
 
